@@ -1,0 +1,409 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333;
+    background-color: #f8f8f8;
+}
+
+header {
+    background-color: #3eafa7; /* Teal */
+    color: #fff; /* White text for contrast */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    font-size: 28px;
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-right: 25px;
+}
+
+header nav ul li a {
+    color: #fff; /* White text for contrast */
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #e0b084; /* Light brown for hover effect */
+}
+
+#hero {
+    background: url('hero-bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 150px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background-color: #3eafa7; /* Teal */
+    background-blend-mode: multiply; /* Overlay blend mode */
+}
+
+.hero-content {
+    max-width: 600px;
+    animation: fadeIn 2s ease-in;
+}
+
+#hero h1 {
+    font-size: 52px;
+    margin: 0;
+    font-family: 'Georgia', serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#hero p {
+    font-size: 24px;
+    margin: 20px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.hero-btn {
+    background-color: #e0b084; /* Light brown */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #d19464; /* Darker shade of brown on hover */
+}
+
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #6b4f4f; /* Darker shade for contrast */
+}
+
+
+
+    #about img {
+        display: block; /* Ensures the image behaves correctly */
+        margin: 0 auto; /* Centers the image horizontally */
+        max-width: 100%; /* Ensures the image resizes proportionally */
+        height: auto; /* Maintains aspect ratio */
+        border-radius: 10px; /* Adds rounded corners to the image */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+    }
+
+    
+    #signup {
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    #signup h2 {
+        text-align: center;
+        color: #333;
+    }
+
+    #signup form {
+        text-align: left;
+    }
+
+    #signup label {
+        font-weight: bold;
+        color: #555;
+    }
+
+    #signup input[type="email"],
+    #signup input[type="password"],
+    #signup input[type="text"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    #signup button {
+        width: 100%;
+        padding: 12px;
+        background-color: #3eafa7;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    #signup button:hover {
+        background-color: #2e7c75;
+    }
+    
+    #signin {
+        max-width: 400px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    #signin h2 {
+        text-align: center;
+        color: #333;
+    }
+
+    #signin form {
+        text-align: left;
+    }
+
+    #signin label {
+        font-weight: bold;
+        color: #555;
+    }
+
+    #signin input[type="email"],
+    #signin input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    #signin button {
+        width: 100%;
+        padding: 12px;
+        background-color: #3eafa7;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    #signin button:hover {
+        background-color: #2e7c75;
+    }
+    .add-to-cart-btn {
+        background-color: #e0b084; /* Light brown */
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+    }
+    
+    .add-to-cart-btn:hover {
+        background-color: #d19464; /* Darker shade of brown on hover */
+    }
+    
+    .add-to-cart-btn i {
+        margin-left: 5px; /* Add space between text and icon */
+    }
+    
+    /* Style for shopping cart icon */
+    .fa-shopping-cart {
+        font-size: 18px; /* Adjust size as needed */
+        vertical-align: middle;
+    }
+    
+
+
+
+
+
+#menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    background-color: #fff; /* White background */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    text-align: center;
+    animation: zoomIn 1s ease-in;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+.menu-item img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.menu-item h3 {
+    font-size: 22px;
+    margin: 15px 0 10px 0;
+    color: #6b4f4f; /* Darker shade for contrast */
+}
+
+.menu-item p {
+    padding: 0 15px 20px;
+    color: #555;
+}
+/* Styling for the reviews section */
+#reviews {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#reviews h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #6b4f4f; /* Darker shade for contrast */
+}
+
+/* Styling for the review form */
+#review-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#review-form h3 {
+    text-align: center;
+    color: #333;
+}
+
+#review-form form {
+    text-align: left;
+}
+
+#review-form label {
+    font-weight: bold;
+    color: #555;
+}
+
+#review-form input[type="text"],
+#review-form select,
+#review-form textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#review-form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #3eafa7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#review-form button[type="submit"]:hover {
+    background-color: #2e7c75; /* Darker shade on hover */
+}
+
+/* Styling for the displayed reviews */
+#review-list {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.review {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.review p {
+    color: #555;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.review strong {
+    color: #333;
+}
+
+.review p:last-child {
+    margin-bottom: 0;
+}
+
+footer {
+    background-color: #3eafa7; /* Teal */
+    color: #fff; /* White text for contrast */
+    padding: 15px 0;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.5);
+    }
+    to {
+        transform: scale(1);
+    }
+}

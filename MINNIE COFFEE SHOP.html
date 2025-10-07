@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)http://127.0.0.1:5500/indexa2.html?payment=cod#contact -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINNIE COFFEE SHOP</title>
+    <link rel="stylesheet" href="./MINNIE COFFEE SHOP_files/stylesA2.css">
+    
+</head>
+<body>
+    <header>
+        <div class="logo">MINNIE COFFEE SHOP</div>
+        <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#home">Home</a></li>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#about">About</a></li>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#menu">Menu</a></li>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#signup">Sign Up</a></li>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#signin">Sign In</a></li>
+                <li><a href="http://127.0.0.1:5500/indexa2.html?payment=cod#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Welcome to MINNIE COFFEE SHOP</h1>
+            <p>Freshly brewed coffee just for you.</p>
+            <a href="http://127.0.0.1:5500/indexa2.html?payment=cod#menu" class="hero-btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are a local coffee shop serving freshly brewed coffee and homemade pastries.</p>
+        <img src="./MINNIE COFFEE SHOP_files/pexels-photo-1051073.jpeg" width="200" height="100" alt="Coffee Shop">
+    </section>
+    <section id="signup" style="display: none;"> 
+        <h2>Sign Up</h2>
+        <form action="http://127.0.0.1:5500/signup" method="POST">
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required=""><br><br>
+            
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required=""><br><br>
+    
+            <!-- Additional fields as needed (e.g., name, phone number) -->
+            
+            <button type="submit">Sign Up</button>
+        </form>
+    </section>
+    <section id="signin" style="display: none;">
+        <h2>Sign In</h2>
+        <form action="http://127.0.0.1:5500/signin" method="POST">
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required=""><br><br>
+            
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required=""><br><br>
+    
+            <button type="submit">Sign In</button>
+        </form>
+    </section>
+    
+    
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-item">
+            <img src="./MINNIE COFFEE SHOP_files/pexels-photo-437716.jpeg" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Rich and bold espresso.</p>
+            <p class="price">$2.50</p>
+            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+
+        </div>
+        <div class="menu-item">
+            <img src="./MINNIE COFFEE SHOP_files/pexels-photo-1036444.jpeg" alt="Latte">
+            <h3>Latte</h3>
+            <p>Smooth and creamy latte.</p>
+            <p class="price">$3.50</p>
+            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+    
+        </div>
+        <div class="menu-item">
+            <img src="./MINNIE COFFEE SHOP_files/pexels-photo-302897.jpeg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Perfectly balanced cappuccino.</p>
+            <p class="price">$4.50</p>
+            <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart <i class="fas fa-shopping-cart"></i></button>
+    
+        </div>
+    </section>
+    <section id="reviews">
+        <h2>Customer Reviews</h2>
+        <div id="review-form">
+            <h3>Leave a Review</h3>
+            <form id="review-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required=""><br><br>
+                <label for="rating">Rating:</label>
+                <select id="rating" name="rating" required="">
+                    <option value="5">⭐⭐⭐⭐⭐</option>
+                    <option value="4">⭐⭐⭐⭐</option>
+                    <option value="3">⭐⭐⭐</option>
+                    <option value="2">⭐⭐</option>
+                    <option value="1">⭐</option>
+                </select><br><br>
+                <label for="review">Review:</label><br>
+                <textarea id="review" name="review" rows="4" required=""></textarea><br><br>
+                <button type="submit">Submit Review</button>
+            </form>
+        </div>
+        <div id="review-list">
+            <!-- Reviews will be dynamically added here -->
+        </div>
+    </section>
+    <section id="buy-now">
+        <div class="buy-now">
+            <button onclick="toggleDeliveryForm()">Buy Now</button>
+        </div>
+        <div id="delivery-form" class="delivery-form">
+            <h2>Delivery Address</h2>
+            <form>
+                <label for="address">Delivery Address:</label>
+                <input type="text" id="address" name="address" placeholder="Enter your delivery address..." required="">
+                <button type="button" onclick="togglePaymentMethod()">Next</button>
+            </form>
+        </div>
+        <div id="payment-method" class="payment-method">
+            <h2>Select Payment Method</h2>
+            <form>
+                <input type="radio" id="cash" name="payment" value="cash">
+                <label for="cash">Cash on Delivery</label><br>
+                <input type="radio" id="cod" name="payment" value="cod">
+                <label for="cod">Credit Card / Debit Card</label><br>
+                <button type="submit">Pay Now</button>
+            </form>
+        </div>
+    </section>
+    
+    
+    
+
+    <footer>
+        <p>© 2024 MINNIE COFFEE SHOP. All rights reserved.</p>
+    </footer>
+    <script type="module" src="./MINNIE COFFEE SHOP_files/script a2.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+
+</body></html>

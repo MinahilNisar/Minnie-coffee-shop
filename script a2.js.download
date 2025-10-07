@@ -1,0 +1,46 @@
+// JavaScript code to handle toggle and form submission
+
+// Function to toggle display of delivery address form
+function toggleDeliveryForm() {
+    var deliveryForm = document.getElementById("delivery-form");
+    deliveryForm.style.display = (deliveryForm.style.display === "none" || deliveryForm.style.display === "") ? "block" : "none";
+}
+
+// Function to toggle display of payment method options
+function togglePaymentMethod() {
+    var paymentMethod = document.getElementById("payment-method");
+    paymentMethod.style.display = (paymentMethod.style.display === "none" || paymentMethod.style.display === "") ? "block" : "none";
+}
+// JavaScript code to handle "Add to Cart" functionality
+
+// Function to add item to cart (example)
+function addToCart() {
+    // Add your logic here, such as updating a cart object or showing a confirmation message
+    alert('Item added to cart!');
+}
+// JavaScript code for handling review submission and display
+
+// Function to handle form submission
+document.getElementById('review-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    let name = document.getElementById('name').value;
+    let rating = document.getElementById('rating').value;
+    let review = document.getElementById('review').value;
+    
+    // You can store the review data or send it to a server here
+    
+    // Example: Display the review on the page
+    displayReview(name, rating, review);
+});
+
+// Function to display reviews dynamically
+function displayReview(name, rating, review) {
+    let reviewList = document.getElementById('review-list');
+    let newReview = document.createElement('div');
+    newReview.classList.add('review');
+    newReview.innerHTML = `
+        <p><strong>${name}</strong> - Rated ${rating} stars</p>
+        <p>${review}</p>
+    `;
+    reviewList.appendChild(newReview);
+}
